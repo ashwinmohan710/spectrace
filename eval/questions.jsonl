@@ -1,0 +1,60 @@
+{"q": "What happens after too many failed logon attempts?", "ids": ["AC-7"], "split": "dev"}
+{"q": "Which control covers warning banners shown before signing in?", "ids": ["AC-8"], "split": "test"}
+{"q": "When should a user's session be locked?", "ids": ["AC-11"], "split": "dev"}
+{"q": "How are remote access connections authorized?", "ids": ["AC-17"], "split": "test"}
+{"q": "What controls apply to wireless networking?", "ids": ["AC-18"], "split": "dev"}
+{"q": "How do we limit users to only the access they need?", "ids": ["AC-6"], "split": "test"}
+{"q": "Why should duties be split between different people?", "ids": ["AC-5"], "split": "dev"}
+{"q": "How should system accounts be created and removed?", "ids": ["AC-2"], "split": "test"}
+{"q": "Are temporary and emergency accounts disabled automatically?", "ids": ["AC-2(2)"], "split": "dev"}
+{"q": "How should passwords be stored?", "ids": ["IA-5(1)"], "split": "test"}
+{"q": "Is multi-factor authentication required for privileged accounts?", "ids": ["IA-2(1)", "IA-2"], "split": "dev"}
+{"q": "Who reviews and analyzes audit records?", "ids": ["AU-6"], "split": "test"}
+{"q": "What information should each audit record contain?", "ids": ["AU-3"], "split": "dev"}
+{"q": "How long do we keep audit logs?", "ids": ["AU-11", "AU-4"], "split": "test"}
+{"q": "How is audit information protected from tampering?", "ids": ["AU-9"], "split": "dev"}
+{"q": "What training do users get about security?", "ids": ["AT-2"], "split": "test"}
+{"q": "How are changes to systems reviewed before they are made?", "ids": ["CM-3"], "split": "dev"}
+{"q": "How do we keep an inventory of system components?", "ids": ["CM-8"], "split": "test"}
+{"q": "How should a baseline configuration be maintained?", "ids": ["CM-2"], "split": "dev"}
+{"q": "Which software are users allowed to install?", "ids": ["CM-11"], "split": "test"}
+{"q": "What goes into a contingency plan?", "ids": ["CP-2"], "split": "dev"}
+{"q": "How often are backups made?", "ids": ["CP-9"], "split": "test"}
+{"q": "Do we need an alternate site if the primary one goes down?", "ids": ["CP-7", "CP-6"], "split": "dev"}
+{"q": "How should security incidents be reported?", "ids": ["IR-6"], "split": "test"}
+{"q": "What is needed to handle an incident?", "ids": ["IR-4", "IR-8"], "split": "dev"}
+{"q": "How should hard drives be wiped before disposal?", "ids": ["MP-6"], "split": "test"}
+{"q": "How is physical access to the building controlled?", "ids": ["PE-3"], "split": "dev"}
+{"q": "What protects equipment from fire?", "ids": ["PE-13"], "split": "test"}
+{"q": "Are people screened before getting access?", "ids": ["PS-3"], "split": "dev"}
+{"q": "What happens to access when an employee is terminated?", "ids": ["PS-4"], "split": "test"}
+{"q": "How often should we scan for vulnerabilities?", "ids": ["RA-5"], "split": "dev"}
+{"q": "How is data protected while it is sent over a network?", "ids": ["SC-8", "SC-8(1)"], "split": "test"}
+{"q": "How is stored data encrypted?", "ids": ["SC-28", "SC-28(1)"], "split": "dev"}
+{"q": "How are denial of service attacks handled?", "ids": ["SC-5"], "split": "test"}
+{"q": "What protects the network boundary?", "ids": ["SC-7"], "split": "dev"}
+{"q": "How should cryptographic keys be managed?", "ids": ["SC-12"], "split": "test"}
+{"q": "How quickly must software flaws be patched?", "ids": ["SI-2"], "split": "dev"}
+{"q": "What defends against malware?", "ids": ["SI-3"], "split": "test"}
+{"q": "How do we detect attacks on the system?", "ids": ["SI-4"], "split": "dev"}
+{"q": "How are suppliers assessed for risk?", "ids": ["SR-6", "SR-3"], "split": "test"}
+{"q": "What is required for penetration testing?", "ids": ["CA-8"], "split": "dev"}
+{"q": "How are input values from users checked?", "ids": ["SI-10"], "split": "test"}
+{"q": "What is the best pizza topping?", "ids": [], "split": "dev"}
+{"q": "How much is the fine for violating GDPR?", "ids": [], "split": "test"}
+{"q": "What is the capital of France?", "ids": [], "split": "dev"}
+{"q": "How do I make sourdough bread?", "ids": [], "split": "test"}
+{"q": "Which programming language should a beginner learn?", "ids": [], "split": "dev"}
+{"q": "What salary does a security engineer earn?", "ids": [], "split": "test"}
+{"q": "How do I file my income taxes?", "ids": [], "split": "dev"}
+{"q": "Who won the last football world cup?", "ids": [], "split": "test"}
+{"q": "What is the price of an AWS S3 bucket?", "ids": [], "split": "dev"}
+{"q": "How do I change the oil in my car?", "ids": [], "split": "test"}
+{"q": "What year was the Eiffel Tower built?", "ids": [], "split": "dev"}
+{"q": "Which phone has the best camera?", "ids": [], "split": "test"}
+{"q": "How do I train a puppy?", "ids": [], "split": "dev"}
+{"q": "What is the boiling point of nitrogen?", "ids": [], "split": "test"}
+{"q": "Recommend a good science fiction novel", "ids": [], "split": "dev"}
+{"q": "How many calories are in an avocado?", "ids": [], "split": "test"}
+{"q": "What exchange rate should we use for euros?", "ids": [], "split": "dev"}
+{"q": "How do I knit a scarf?", "ids": [], "split": "test"}

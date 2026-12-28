@@ -1,0 +1,20 @@
+{
+  "dev": {
+    "answerable": 21,
+    "right_control_first": 18,
+    "right_control_in_top_5": 20,
+    "answered": 21,
+    "unanswerable": 9,
+    "refused": 9
+  },
+  "test": {
+    "answerable": 21,
+    "right_control_first": 16,
+    "right_control_in_top_5": 19,
+    "answered": 19,
+    "unanswerable": 9,
+    "refused": 9
+  },
+  "threshold": -4.611,
+  "enhancement_penalty": 2.0
+}
