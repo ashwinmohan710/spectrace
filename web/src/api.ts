@@ -30,4 +30,4 @@ export async function get<T>(path: string): Promise<T> {
 export const revName = (rev: Rev) => (rev === "r4" ? "Revision 4" : "Revision 5");
 
 export const titleCase = (title: string) =>
-  title.toLowerCase().replace(/(^|[\s(|/-])([a-z])/g, (_, a, b) => a + b.toUpperCase()).replace(/ \| /g, ": ");
+  title.toLowerCase().replace(/(^|[\s(|/-])([a-z])/g, (_, a, b) => a + b.toUpperCase()).replace(/ \| /g, ": ").replace(/ (And|Of|For|The|To|On|In|Or) /g, (w) => w.toLowerCase());
