@@ -18,7 +18,8 @@ revision 4 and revision 5, word by word.
 ## Results
 
 60 questions that I wrote and labelled (`eval/questions.jsonl`). Half were used to tune the ranking and
-the refusal threshold; these numbers are from the other half.
+the refusal threshold; these numbers are from the other half. I had seen that half's misses once before
+changing the ranking, so treat it as a check, not a blind test.
 
 | Held-out questions | Result |
 | --- | --- |
